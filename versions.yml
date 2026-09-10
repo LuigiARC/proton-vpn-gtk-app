@@ -1,3 +1,14 @@
+version: 4.18.1
+time: 2026/08/25 16:00
+author: Pep Llaneras
+email: josep.llaneras@proton.ch
+description:
+- "i18n(weekly-mr): Upgrade translations from crowdin (c6618d56). (L10n bot)"
+- "chore: Bump devtools. (Axel Langenskiold)"
+- "fix: Scrolling protocols dropdown triggered callback cascade (Luke Titley)"
+- "fix: Remove non ASCII chars for user facing strings (Axel Langenskiold)"
+- "feat: Only free countries are connectable for free tier users (behind feature flag) (Richard Paterson)"
+---
 version: 4.18.0
 time: 2026/08/12 14:27
 author: Axel Langenskiold
